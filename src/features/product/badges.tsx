@@ -32,7 +32,9 @@ export function productBadges(p: Product): BadgeKind[] {
 
 export function Badge({ kind }: { kind: BadgeKind }) {
   return (
-    <span className={`inline-flex h-6 items-center rounded-sm px-2 text-xs font-semibold ${styles[kind]}`}>
+    <span
+      className={`inline-flex h-6 items-center whitespace-nowrap rounded-sm px-2 text-xs font-semibold ${styles[kind]}`}
+    >
       {labels[kind]}
     </span>
   );
