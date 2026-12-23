@@ -11,9 +11,7 @@ export function DemoAccountsPanel({ next, currentUserId }: { next: string; curre
       <h2 id="demo-heading" className="font-sans text-base font-semibold">
         Demo accounts
       </h2>
-      <p className="mt-1 text-sm text-ink-soft">
-        Development only. Pick an account to see what each role can do. Not shown in production.
-      </p>
+      <p className="mt-1 text-sm text-ink-soft">Pick one to see what each role can do. No password needed.</p>
       <ul className="mt-4 grid gap-2">
         {DEMO_ACCOUNTS.map((account) => (
           <li key={account.id}>
